@@ -97,7 +97,8 @@ Nota: El backend estará disponible en http://localhost:3000
 
 ### Base de datos
 
-#### Modelo Prisma
+
+```Modelo Prisma 
 model Categoria {
   id        String   @id @default(uuid())
   nombre    String   @unique
@@ -120,4 +121,4 @@ model Gasto {
   @@index([fechaHora])
   @@index([categoriaId])
 }
-
+```
