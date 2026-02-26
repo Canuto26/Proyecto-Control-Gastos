@@ -20,77 +20,77 @@ cd control-gastos
 ### FRONTEND
 -  React 19
 
-npm install
-npm install react react-dom
-npm install -D @vitejs/plugin-react vite
-npm install -D globals
+* npm install
+* npm install react react-dom
+* npm install -D @vitejs/plugin-react vite
+* npm install -D globals
 
 
 - TypeScript
 
-npm install -D typescript @types/node @types/react @types/react-dom
-npm install -D eslint @eslint/js typescript-eslint
-npm install -D eslint-plugin-react-hooks eslint-plugin-react-refresh
+* npm install -D typescript @types/node @types/react @types/react-dom
+* npm install -D eslint @eslint/js typescript-eslint
+* npm install -D eslint-plugin-react-hooks eslint-plugin-react-refresh
 
 #### Configuracion
 1. Entrar al directorio del frontend (desde la raíz del proyecto)
-cd frontend
+- cd frontend
 
 2. Configurar la URL de la API en .env
-VITE_API_URL=http://localhost:3000/api
+- VITE_API_URL=http://localhost:3000/api
 
 3. Iniciar la aplicación en modo desarrollo
-npm run dev
+- npm run dev
 
 #### Scripts disponibles
-npm run dev          # Inicia servidor de desarrollo
-npm run build        # Compila para producción
-npm run preview      # Vista previa de la compilación
-npm run lint         # Ejecuta linter
+1. npm run dev          # Inicia servidor de desarrollo
+2. npm run build        # Compila para producción
+3. npm run preview      # Vista previa de la compilación
+4. npm run lint         # Ejecuta linter
 
 ### BACKEND
 
 - Node.js
-npm install
-npm install express cors helmet morgan dotenv express-validator
-npm install @prisma/client
+* npm install
+* npm install express cors helmet morgan dotenv express-validator
+* npm install @prisma/client
 
 - Typescript
 
-npm install -D typescript @types/node @types/express @types/cors @types/morgan
-npm install -D prisma ts-node nodemon
-npm install -D @types/express-validator
+* npm install -D typescript @types/node @types/express @types/cors @types/morgan
+* npm install -D prisma ts-node nodemon
+* npm install -D @types/express-validator
 
 
 #### Configuración
 
 1. Entrar al directorio del backend
-cd backend
+- cd backend
 
 2. Configurar la base de datos en .env
-Edita el archivo .env con tus credenciales de PostgreSQL:
+* Edita el archivo .env con tus credenciales de PostgreSQL:
 - DATABASE_URL="postgresql://usuario:contraseña@localhost:5432/control_gastos_db?schema=public"
 - PORT=3000
 - CLIENT_URL="http://localhost:5173"
 
 3. Crear la base de datos en PostgreSQL
-CREATE DATABASE blue_building_db;
+* CREATE DATABASE blue_building_db;
 
 4. Ejecutar migraciones de Prisma
-npx prisma migrate dev --name init
+* npx prisma migrate dev --name init
 
 5. Iniciar el servidor en modo desarrollo
-npm run dev
+* npm run dev
 
 Nota: El backend estará disponible en http://localhost:3000
 
 #### Scripts disponibles
 
-npm run dev            # Inicia servidor en desarrollo 
-npm run build        # Compila TypeScript a JavaScript
-npm start            # Inicia servidor en producción
-npm run prisma:generate  # Genera cliente Prisma
-npm run prisma:studio    # Abre Prisma Studio (interfaz gráfica)
+1. npm run dev            # Inicia servidor en desarrollo 
+2. npm run build        # Compila TypeScript a JavaScript
+3. npm start            # Inicia servidor en producción
+4. npm run prisma:generate  # Genera cliente Prisma
+5. npm run prisma:studio    # Abre Prisma Studio (interfaz gráfica)
 
 
 
