@@ -1,0 +1,53 @@
+.content {
+    text-align: center;
+    padding: var(--espaciado-md) 0;
+  }
+  
+  .icon {
+    font-size: 4rem;
+    margin-bottom: var(--espaciado-lg);
+    animation: pulse 0.5s ease;
+  }
+  
+  .iconPeligro {
+    color: var(--color-peligro);
+  }
+  
+  .iconAdvertencia {
+    color: var(--color-advertencia);
+  }
+  
+  .iconInfo {
+    color: var(--color-info);
+  }
+  
+  .iconExito {
+    color: var(--color-exito);
+  }
+  
+  .message {
+    font-size: 1.1rem;
+    color: var(--color-texto);
+    margin: 0;
+    line-height: 1.6;
+  }
+  
+  @keyframes pulse {
+    0%, 100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.1);
+    }
+  }
+  
+ 
+  @media (max-width: 768px) {
+    .icon {
+      font-size: 3rem;
+    }
+    
+    .message {
+      font-size: 1rem;
+    }
+  }

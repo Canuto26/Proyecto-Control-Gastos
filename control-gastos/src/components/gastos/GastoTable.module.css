@@ -1,0 +1,112 @@
+.resumen {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--espaciado-md) var(--espaciado-lg);
+    background: var(--color-primario-claro);
+    border-radius: var(--radio-lg);
+    margin-bottom: var(--espaciado-lg);
+  }
+  
+  .totalAcumulado,
+  .conteoGastos {
+    display: flex;
+    align-items: center;
+    gap: var(--espaciado-sm);
+  }
+  
+  .totalLabel,
+  .conteoLabel {
+    font-weight: var(--peso-medium);
+    color: var(--color-texto-claro);
+    font-size: 0.95rem;
+  }
+  
+  .totalValor {
+    font-weight: var(--peso-bold);
+    font-size: 1.2rem;
+    color: var(--color-primario);
+  }
+  
+  .conteoValor {
+    font-weight: var(--peso-bold);
+    font-size: 1.2rem;
+    color: var(--color-texto);
+  }
+  
+  .tablaContainer {
+    overflow-x: auto;
+    border-radius: var(--radio-lg);
+    border: 1px solid var(--color-borde-claro);
+  }
+  
+  .tabla {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px;
+  }
+  
+  .tabla th {
+    background: var(--color-fondo-alterno);
+    padding: var(--espaciado-md) var(--espaciado-lg);
+    text-align: left;
+    font-weight: var(--peso-semibold);
+    color: var(--color-texto);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid var(--color-borde);
+  }
+  
+  .tabla td {
+    padding: var(--espaciado-md) var(--espaciado-lg);
+    border-bottom: 1px solid var(--color-borde-claro);
+    vertical-align: middle;
+  }
+  
+  .btnOrden {
+    background: none;
+    border: none;
+    font-weight: var(--peso-semibold);
+    color: var(--color-texto);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--espaciado-sm);
+    padding: var(--espaciado-xs) 0;
+    transition: var(--transicion-rapida);
+    width: 100%;
+  }
+  
+  .btnOrden:hover {
+    color: var(--color-primario);
+  }
+  
+  .btnOrden i {
+    font-size: 1rem;
+    opacity: 0.5;
+  }
+  
+  .btnOrden.active i {
+    opacity: 1;
+    color: var(--color-primario);
+  }
+  
+  .loadingCell {
+    text-align: center;
+    padding: var(--espaciado-xxl) !important;
+    color: var(--color-texto-claro);
+  }
+  
+  .emptyCell {
+    padding: 0 !important;
+  }
+  
+
+  @media (max-width: 768px) {
+    .resumen {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--espaciado-md);
+    }
+  }

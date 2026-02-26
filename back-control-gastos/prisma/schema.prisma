@@ -1,0 +1,37 @@
+// prisma/schema.prisma
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")  // ← La URL va AQUÍ en v6
+}
+
+model Categoria {
+  id        String   @id @default(uuid())
+  nombre    String   @unique @db.VarChar(100)
+  gastos    Gasto[]
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("categorias")
+}
+
+model Gasto {
+  id          String   @id @default(uuid())
+  descripcion String   @db.VarChar(255)
+  monto       Decimal    @db.Decimal(10, 2)
+  fechaHora   DateTime @map("fecha_hora")
+  
+  categoria   Categoria @relation(fields: [categoriaId], references: [id])
+  categoriaId String    @map("categoria_id")
+  
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@unique([descripcion, monto, fechaHora])
+  @@index([fechaHora])
+  @@index([categoriaId])
+  @@map("gastos")
+}

@@ -1,0 +1,127 @@
+/* components/layout/Header.module.css */
+.header {
+    background: rgba(255, 255, 255, 0.95);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border-radius: var(--radio-xl);
+    box-shadow: var(--sombra-fuerte);
+    margin-bottom: var(--espaciado-xl);
+    position: sticky;
+    top: var(--espaciado-md);
+    z-index: var(--z-index-sticky);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    animation: slideDown 0.5s ease;
+  }
+  
+  .contenido {
+    padding: var(--espaciado-md) var(--espaciado-xl);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--espaciado-lg);
+  }
+  
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: var(--espaciado-sm);
+  }
+  
+  .logo i {
+    font-size: 2.5rem;
+    color: var(--color-primario);
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+  }
+  
+  .logo h1 {
+    font-size: 2rem;
+    font-weight: var(--peso-bold);
+    color: var(--color-texto);
+  }
+  
+  .logo h1 span {
+    color: var(--color-primario);
+    font-weight: var(--peso-extrabold);
+  }
+  
+  .totalGeneral {
+    background: linear-gradient(135deg, var(--color-primario), var(--color-secundario));
+    padding: var(--espaciado-sm) var(--espaciado-lg);
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    gap: var(--espaciado-sm);
+    color: white;
+    box-shadow: 0 10px 20px rgba(67, 97, 238, 0.3);
+  }
+  
+  .totalLabel {
+    font-size: 0.9rem;
+    opacity: 0.9;
+    font-weight: var(--peso-medium);
+  }
+  
+  .totalMonto {
+    font-size: 1.5rem;
+    font-weight: var(--peso-bold);
+    letter-spacing: -0.5px;
+  }
+  
+  .btnMenuMovil {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    color: var(--color-texto);
+    cursor: pointer;
+    padding: var(--espaciado-sm);
+    border-radius: var(--radio-md);
+    transition: var(--transicion-rapida);
+  }
+  
+  .btnMenuMovil:hover {
+    background: var(--color-fondo-alterno);
+  }
+  
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  
+  @media (max-width: 768px) {
+    .contenido {
+      flex-direction: column;
+      text-align: center;
+    }
+    
+    .totalGeneral {
+      width: 100%;
+      justify-content: center;
+    }
+    
+    .btnMenuMovil {
+      display: block;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .logo h1 {
+      font-size: 1.5rem;
+    }
+    
+    .logo i {
+      font-size: 2rem;
+    }
+    
+    .totalMonto {
+      font-size: 1.2rem;
+    }
+  }

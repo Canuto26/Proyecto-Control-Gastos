@@ -1,0 +1,216 @@
+.row {
+    transition: var(--transicion-normal);
+    animation: slideInRight 0.3s ease;
+    animation-fill-mode: both;
+  }
+  
+  .row.selected {
+    background: var(--color-primario-claro);
+    border-left: 4px solid var(--color-primario);
+  }
+  
+  .row:hover {
+    background: var(--color-fondo-alterno);
+  }
+  
+  .descripcionContainer {
+    position: relative;
+    display: inline-block;
+  }
+  
+  .descripcion {
+    font-weight: var(--peso-medium);
+    color: var(--color-texto);
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    max-width: 250px;
+  }
+  
+  .idHint {
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    background: var(--color-texto);
+    color: white;
+    padding: 4px 8px;
+    border-radius: var(--radio-sm);
+    font-size: 0.75rem;
+    white-space: nowrap;
+    z-index: var(--z-index-tooltip);
+    pointer-events: none;
+    opacity: 0.9;
+  }
+  
+  .idHint::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 10px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: var(--color-texto) transparent transparent transparent;
+  }
+  
+  .monto {
+    font-weight: var(--peso-semibold);
+    font-size: 1rem;
+  }
+  
+  .monto.positivo {
+    color: var(--color-exito);
+  }
+  
+  .monto.negativo {
+    color: var(--color-peligro);
+  }
+  
+  .fecha {
+    display: flex;
+    align-items: center;
+    gap: var(--espaciado-sm);
+    color: var(--color-texto-claro);
+    font-size: 0.9rem;
+  }
+  
+  .fecha i {
+    font-size: 0.85rem;
+    opacity: 0.7;
+  }
+  
+  .categoriaBadge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--espaciado-xs);
+    padding: var(--espaciado-xs) var(--espaciado-md);
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: var(--peso-medium);
+    white-space: nowrap;
+  }
+  
+  .categoriaBadge i {
+    font-size: 0.75rem;
+  }
+  
+  .alimentacion {
+    background: #e8f5e9;
+    color: #2e7d32;
+  }
+  
+  .transporte {
+    background: #e3f2fd;
+    color: #1565c0;
+  }
+  
+  .entretenimiento {
+    background: #f3e5f5;
+    color: #7b1fa2;
+  }
+  
+  .servicios {
+    background: #fff3e0;
+    color: #e65100;
+  }
+  
+  .salud {
+    background: #fce4ec;
+    color: #c2185b;
+  }
+  
+  .educacion {
+    background: #e0f2f1;
+    color: #00695c;
+  }
+  
+  .ropa {
+    background: #f1f8e9;
+    color: #33691e;
+  }
+  
+  .hogar {
+    background: #efebe9;
+    color: #4e342e;
+  }
+  
+  .default {
+    background: var(--color-fondo-alterno);
+    color: var(--color-texto-claro);
+  }
+  
+  .desconocida {
+    background: #ffebee;
+    color: var(--color-peligro);
+  }
+  
+  .acciones {
+    display: flex;
+    gap: var(--espaciado-xs);
+    opacity: 0.7;
+    transition: var(--transicion-rapida);
+  }
+  
+  .row:hover .acciones {
+    opacity: 1;
+  }
+  
+  .btnAccion {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: var(--radio-sm);
+    cursor: pointer;
+    transition: var(--transicion-rapida);
+    background: transparent;
+    color: var(--color-texto-claro);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .btnAccion:hover {
+    transform: scale(1.1);
+  }
+  
+  .btnEditar:hover {
+    color: var(--color-info);
+    background: #e1f5fe;
+  }
+  
+  .btnEliminar:hover {
+    color: var(--color-peligro);
+    background: #ffebee;
+  }
+  
+  @keyframes slideInRight {
+    from {
+      opacity: 0;
+      transform: translateX(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .fecha {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2px;
+    }
+    
+    .fecha i {
+      display: none;
+    }
+    
+    .acciones {
+      opacity: 1;
+    }
+    
+    .idHint {
+      display: none;
+    }
+  }

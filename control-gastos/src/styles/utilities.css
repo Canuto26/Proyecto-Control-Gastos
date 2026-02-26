@@ -1,0 +1,91 @@
+
+.d-none { display: none; }
+.d-block { display: block; }
+.d-flex { display: flex; }
+.d-grid { display: grid; }
+
+
+.flex-row { flex-direction: row; }
+.flex-column { flex-direction: column; }
+.flex-wrap { flex-wrap: wrap; }
+
+.justify-start { justify-content: flex-start; }
+.justify-end { justify-content: flex-end; }
+.justify-center { justify-content: center; }
+.justify-between { justify-content: space-between; }
+
+.align-start { align-items: flex-start; }
+.align-end { align-items: flex-end; }
+.align-center { align-items: center; }
+
+.gap-1 { gap: var(--espaciado-xs); }
+.gap-2 { gap: var(--espaciado-sm); }
+.gap-3 { gap: var(--espaciado-md); }
+.gap-4 { gap: var(--espaciado-lg); }
+
+
+.text-left { text-align: left; }
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+
+.text-sm { font-size: 0.875rem; }
+.text-md { font-size: 1rem; }
+.text-lg { font-size: 1.125rem; }
+.text-xl { font-size: 1.25rem; }
+
+.font-light { font-weight: var(--peso-light); }
+.font-regular { font-weight: var(--peso-regular); }
+.font-medium { font-weight: var(--peso-medium); }
+.font-bold { font-weight: var(--peso-bold); }
+
+
+.text-primario { color: var(--color-primario); }
+.text-exito { color: var(--color-exito); }
+.text-peligro { color: var(--color-peligro); }
+.text-gris-claro { color: var(--color-texto-claro); }
+
+
+.m-0 { margin: 0; }
+.m-2 { margin: var(--espaciado-sm); }
+.m-3 { margin: var(--espaciado-md); }
+.m-4 { margin: var(--espaciado-lg); }
+
+.mt-2 { margin-top: var(--espaciado-sm); }
+.mt-3 { margin-top: var(--espaciado-md); }
+.mt-4 { margin-top: var(--espaciado-lg); }
+
+.mb-2 { margin-bottom: var(--espaciado-sm); }
+.mb-3 { margin-bottom: var(--espaciado-md); }
+.mb-4 { margin-bottom: var(--espaciado-lg); }
+
+
+.p-0 { padding: 0; }
+.p-2 { padding: var(--espaciado-sm); }
+.p-3 { padding: var(--espaciado-md); }
+.p-4 { padding: var(--espaciado-lg); }
+
+
+.w-full { width: 100%; }
+.w-auto { width: auto; }
+
+
+.rounded-sm { border-radius: var(--radio-sm); }
+.rounded-md { border-radius: var(--radio-md); }
+.rounded-lg { border-radius: var(--radio-lg); }
+.rounded-full { border-radius: var(--radio-circular); }
+
+
+.cursor-pointer { cursor: pointer; }
+.cursor-not-allowed { cursor: not-allowed; }
+
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}

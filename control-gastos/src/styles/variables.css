@@ -1,0 +1,60 @@
+
+:root {
+    /* Colores principales */
+    --color-primario: #2a9d8f;          
+    --color-primario-oscuro: #1f776d;   
+    --color-primario-claro: #e0f7f4;    
+    --color-secundario: #e76f51;        
+    --color-exito: #4caf50;             
+    --color-peligro: #d62828;           
+    --color-advertencia: #f4a261;       
+    --color-info: #457b9d;              
+    
+
+    --color-fondo: #fdfdfd;             
+    --color-fondo-tarjeta: #ffffff;     
+    --color-fondo-alterno: #f1f1f1;     
+    
+
+    --color-texto: #2d2d2d;             
+    --color-texto-claro: #6b7280;       
+    --color-texto-muy-claro: #9ca3af;   
+    
+
+    --color-borde: #dcdcdc;             
+    --color-borde-claro: #e5e7eb;       
+    --sombra: 0 10px 30px -5px rgba(42, 157, 143, 0.1);
+    --sombra-fuerte: 0 25px 50px -12px rgba(42, 157, 143, 0.25);
+    --sombra-hover: 0 20px 40px -8px rgba(69, 123, 157, 0.3);
+    
+    
+    --espaciado-xs: 4px;
+    --espaciado-sm: 8px;
+    --espaciado-md: 16px;
+    --espaciado-lg: 24px;
+    --espaciado-xl: 32px;
+    --espaciado-xxl: 48px;
+    
+
+    --radio-sm: 4px;
+    --radio-md: 8px;
+    --radio-lg: 12px;
+    --radio-xl: 16px;
+    --radio-circular: 50%;
+    
+
+    --fuente-principal: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --peso-light: 300;
+    --peso-regular: 400;
+    --peso-medium: 500;
+    --peso-semibold: 600;
+    --peso-bold: 700;
+    
+    
+    --transicion-rapida: all 0.2s ease;
+    --transicion-normal: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    
+    --z-index-sticky: 200;
+    --z-index-modal: 1000;
+}

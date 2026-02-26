@@ -1,0 +1,81 @@
+.layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(45deg, #ffffff 0%, #457b9d 100%);
+    padding: var(--espaciado-lg);
+  }
+  
+  .main {
+    flex: 1;
+    animation: fadeIn 0.5s ease;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  
+  /* Scroll to top button */
+  .scrollTop {
+    position: fixed;
+    bottom: var(--espaciado-xl);
+    right: var(--espaciado-xl);
+    width: 50px;
+    height: 50px;
+    border-radius: var(--radio-circular);
+    background: linear-gradient(135deg, var(--color-primario), var(--color-primario-oscuro));
+    color: white;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    box-shadow: var(--sombra-fuerte);
+    transition: var(--transicion-normal);
+    z-index: var(--z-index-tooltip);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+  
+  .scrollTop.visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+  
+  .scrollTop:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--sombra-hover);
+  }
+  
+  .scrollTop:active {
+    transform: translateY(0);
+  }
+  
+  
+  @media (max-width: 768px) {
+    .layout {
+      padding: var(--espaciado-md);
+    }
+    
+    .scrollTop {
+      bottom: var(--espaciado-md);
+      right: var(--espaciado-md);
+      width: 40px;
+      height: 40px;
+      font-size: 1rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .layout {
+      padding: var(--espaciado-sm);
+    }
+  }

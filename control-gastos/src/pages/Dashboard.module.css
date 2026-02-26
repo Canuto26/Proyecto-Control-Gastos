@@ -1,0 +1,176 @@
+
+.main {
+    flex: 1;
+    animation: fadeIn 0.5s ease;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  
+  
+  .ordenamientoContainer {
+    display: flex;
+    align-items: center;
+    gap: var(--espaciado-md);
+    flex-wrap: wrap;
+  }
+  
+  .ordenLabel {
+    font-size: 0.9rem;
+    color: var(--color-texto-claro);
+    font-weight: var(--peso-medium);
+  }
+  
+  .ordenBotones {
+    display: flex;
+    gap: var(--espaciado-xs);
+    flex-wrap: wrap;
+  }
+  
+  .btnOrden {
+    padding: var(--espaciado-sm) var(--espaciado-md);
+    border: 1px solid var(--color-borde);
+    background: white;
+    border-radius: var(--radio-md);
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: var(--transicion-rapida);
+    display: flex;
+    align-items: center;
+    gap: var(--espaciado-sm);
+    color: var(--color-texto);
+  }
+  
+  .btnOrden:hover {
+    background: var(--color-fondo-alterno);
+    border-color: var(--color-primario);
+    transform: translateY(-1px);
+  }
+  
+  .btnOrden.active {
+    background: var(--color-primario);
+    color: white;
+    border-color: var(--color-primario);
+    box-shadow: 0 2px 8px rgba(67, 97, 238, 0.3);
+  }
+  
+  .btnOrden.active i {
+    color: white;
+  }
+  
+  .btnOrden i {
+    font-size: 0.85rem;
+    color: var(--color-texto-claro);
+  }
+  
+  
+  .cardBadge {
+    background: var(--color-primario-claro);
+    color: var(--color-primario-oscuro);
+    padding: var(--espaciado-sm) var(--espaciado-lg);
+    border-radius: 50px;
+    font-weight: var(--peso-medium);
+    font-size: 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--espaciado-xs);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  }
+  
+  .cardBadge i {
+    font-size: 0.85rem;
+  }
+  
+  
+  .seccionCategorias,
+  .seccionRegistro,
+  .seccionGastos {
+    height: fit-content;
+  }
+  
+  .seccionCategorias .cardBody,
+  .seccionRegistro .cardBody,
+  .seccionGastos .cardBody {
+    transition: var(--transicion-normal);
+  }
+  
+  
+  .loadingCategorias,
+  .loadingGastos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 200px;
+    background: var(--color-fondo-alterno);
+    border-radius: var(--radio-lg);
+    padding: var(--espaciado-xl);
+    color: var(--color-texto-claro);
+    font-size: 0.95rem;
+  }
+  
+ 
+  @media (max-width: 768px) {
+    .ordenamientoContainer {
+      flex-direction: column;
+      align-items: flex-start;
+      width: 100%;
+    }
+    
+    .ordenLabel {
+      margin-bottom: var(--espaciado-xs);
+    }
+    
+    .ordenBotones {
+      width: 100%;
+    }
+    
+    .btnOrden {
+      flex: 1;
+      justify-content: center;
+    }
+    
+    .cardBadge {
+      padding: var(--espaciado-xs) var(--espaciado-md);
+      font-size: 0.85rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .ordenBotones {
+      flex-direction: column;
+    }
+    
+    .btnOrden {
+      width: 100%;
+    }
+  }
+  
+  
+  @keyframes slideInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .seccionCategorias {
+    animation: slideInUp 0.4s ease;
+  }
+  
+  .seccionRegistro {
+    animation: slideInUp 0.5s ease;
+  }
+  
+  .seccionGastos {
+    animation: slideInUp 0.6s ease;
+  }
