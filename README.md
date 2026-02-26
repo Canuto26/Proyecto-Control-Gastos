@@ -51,15 +51,15 @@ cd control-gastos
 ### BACKEND
 
 - Node.js
-* npm install
-* npm install express cors helmet morgan dotenv express-validator
-* npm install @prisma/client
+`npm install`
+`npm install express cors helmet morgan dotenv express-validator`
+`npm install @prisma/client`
 
 - Typescript
 
-* npm install -D typescript @types/node @types/express @types/cors @types/morgan
-* npm install -D prisma ts-node nodemon
-* npm install -D @types/express-validator
+`npm install -D typescript @types/node @types/express @types/cors @types/morgan`
+`npm install -D prisma ts-node nodemon`
+`npm install -D @types/express-validator`
 
 
 #### Configuración
@@ -69,10 +69,11 @@ cd control-gastos
 
 2. Configurar la base de datos en .env
 * Edita el archivo .env con tus credenciales de PostgreSQL:
-- DATABASE_URL="postgresql://usuario:contraseña@localhost:5432/control_gastos_db?schema=public"
-- PORT=3000
-- CLIENT_URL="http://localhost:5173"
-
+```.env
+ DATABASE_URL="postgresql://usuario:contraseña@localhost:5432/control_gastos_db?schema=public"
+ PORT=3000
+ CLIENT_URL="http://localhost:5173"
+```
 3. Crear la base de datos en PostgreSQL
 * CREATE DATABASE blue_building_db;
 
@@ -82,7 +83,7 @@ cd control-gastos
 5. Iniciar el servidor en modo desarrollo
 * npm run dev
 
-Nota: El backend estará disponible en http://localhost:3000
+Nota: El backend estará disponible en `http://localhost:3000`
 
 #### Scripts disponibles
 
